@@ -1,5 +1,3 @@
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 # Smart Door Lock System (Arduino)
 
@@ -34,6 +32,17 @@ A smart door lock system built using Arduino, simulated on Tinkercad.
 ## Demo
 - Password unlock demo
 - OTP unlock demo
+
+## 💻 How to Run
+
+1. Open `Smart_Door_Lock.ino` in **Arduino IDE**
+2. Connect:
+   - Arduino Uno
+   - 4×4 Keypad
+   - 16×2 LCD
+   - Servo Motor
+3. Upload to Arduino
+4. Use keypad to test password & OTP flows
 
 ## Note
 This project was built and tested on **Tinkercad** for learning and demonstration purposes.
