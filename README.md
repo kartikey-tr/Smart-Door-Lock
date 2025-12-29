@@ -1,8 +1,8 @@
-# 🔐 Smart Door Lock System (Arduino)
+# Smart Door Lock System (Arduino)
 
 A smart door lock system built using Arduino, simulated on Tinkercad.
 
-## 🚀 Features
+## Features
 - Password-based unlocking
 - OTP-based unlocking
 - 4x4 Keypad input
@@ -11,7 +11,7 @@ A smart door lock system built using Arduino, simulated on Tinkercad.
 - EEPROM-based password storage
 - Masked / unmasked password option
 
-## 🛠️ Components Used
+## Components Used
 - Arduino Uno
 - 4x4 Keypad
 - 16x2 LCD
@@ -19,24 +19,23 @@ A smart door lock system built using Arduino, simulated on Tinkercad.
 - EEPROM (internal)
 - Connecting wires
 
-## 🧠 Concepts Implemented
+## Concepts Implemented
 - EEPROM read/write for persistent storage
 - Secure keypad input handling
 - State-based UI navigation
 - OTP generation using pseudo-random logic
 
-## 📷 Circuit Diagram
+## Circuit Diagram
 ![Circuit](Circuit.png)
 
-## ▶️ Demo
+## Demo
 - Password unlock demo
 - OTP unlock demo
 
-## 📌 Note
+## Note
 This project was built and tested on **Tinkercad** for learning and demonstration purposes.
 
 ---
 
-### 👨‍💻 Author
-**Kartikey Tripathi**  
-B.Tech CSE (1st Year)
+### Author
+**Kartikey Tripathi**
