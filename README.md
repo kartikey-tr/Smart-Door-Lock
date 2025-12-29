@@ -1,3 +1,6 @@
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
 # Smart Door Lock System (Arduino)
 
 A smart door lock system built using Arduino, simulated on Tinkercad.
