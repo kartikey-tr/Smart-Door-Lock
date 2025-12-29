@@ -26,7 +26,7 @@ A smart door lock system built using Arduino, simulated on Tinkercad.
 - OTP generation using pseudo-random logic
 
 ## 📷 Circuit Diagram
-![Circuit](circuit.png)
+![Circuit](Circuit.png)
 
 ## ▶️ Demo
 - Password unlock demo
